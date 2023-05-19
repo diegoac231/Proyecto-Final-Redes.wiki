@@ -11,6 +11,8 @@ Se configuró una red Campus en donde su dirección IP es: 128.14.0.0/16 en dond
 
 ![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/3382d190-f4dd-432e-a928-f43f29e6f030)
 
+Realizamos las subredes con mascara de subred variable organizando las redes de mayor número de clientes requeridos a menos y para cada red se encontró el numero al que se eleva el 2 para que el resultado sea el número mayor más cercano a el de número de clientes requeridos. Luego con ese número que obtuvimos, nos dice el número de ceros que tiene la máscara de subred. Al pasar la máscara de subred, el ultimo número (que lo llamaremos x) se le realiza la siguiente ecuación 256 – x y el resultado es el numero que se le aumentará al ip id y ese será el siguiente ip id de la siguiente red.
+
 VLAN 99: Nativa=====Configurada para los puertos: Fa0/2-0/6, Gig0/1-2
 VLAN 35: Biblioteca=====Configurada para los puertos: Fa0/7-0/10
 VLAN 20: Estudiantes=====Configurada para los puertos: Fa0/11-0/15; Wireless NI
