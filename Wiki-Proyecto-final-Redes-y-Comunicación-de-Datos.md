@@ -403,4 +403,15 @@ def main():
 if __name__ == "__main__":
 	main()
 
+## Bibliografia
 
+Skills for all - Networking Essentials
+https://www.youtube.com/watch?v=5oONb9RKvCM
+https://www.youtube.com/watch?v=Ekr0vXDnlrM
+https://www.youtube.com/watch?v=Q4MmHTT7lPA
+https://www.youtube.com/watch?v=s_ZjESoBfDg
+https://www.youtube.com/watch?v=JTAvQQ5PPmk
+https://www.youtube.com/watch?v=Uh2DcZjrFuM
+https://www.youtube.com/watch?v=IMwxIyqpbMU
+https://www.youtube.com/watch?v=40A-Ya9sDJo
+https://www.youtube.com/watch?v=qRKTaR3jiGg
