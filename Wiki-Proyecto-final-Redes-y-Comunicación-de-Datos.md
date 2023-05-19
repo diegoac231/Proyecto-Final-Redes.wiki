@@ -118,6 +118,75 @@ Con esto realizado, para finalizar unicamente era necesario entrar en cualquier 
 
 ![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/6d29d3f2-0d28-4679-9ab9-00d1099a6679)
 
+## Verificaciones del funcionamiento
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/89098363-1d25-45dd-a2e8-5f0fb350c4d6)
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/ab194498-6b0a-49ed-b804-e5359760dbf1)
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/de18bef7-86ba-4ab8-b5d3-abf64ab699b6)
+
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/78416fd8-2bbd-4e47-8e90-f99c8fe6810c)
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/55590d3d-2914-462f-af43-f63b0130b05e)
+
+El paquete pasa desde la PC2 a el Patch Panel-B
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/9ee88901-04d1-4cd6-a8af-7e82bc7830e5)
+
+Del patch panel-B pasa al SW1
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/75196edf-ae03-497b-9468-d89c30aff955)
+
+Del SW1 pasa al SW3
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/9a8877f8-7846-4827-a091-c9893c59359f)
+
+Del SW3 pasa al router R1_Campus
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/becd5049-aacc-48b1-8941-7ffd9df4f79c)
+
+Del router R1_Campus pasa al patch panel de interconexiones para pasar al SW3
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/7bfe966d-4b92-4a1c-bdef-9cb644ea26f7)
+
+Despues vuelve a pasar al patch panel de interconexiones y va hacia  el SW4, SW1 y el SW2
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/7443f60d-cd57-436d-8d85-8559631a773d)
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/d35d0e88-96df-46e4-bc35-a2dcd49a60e5)
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/becd7962-c348-474f-bf3c-e011096c48bf)
+
+Ya haciendo esto, el paquete llega al PC11
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/ca363720-b8a6-40fe-b993-28bd73cc6729)
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/66f048b8-d0ab-4f89-9a16-30fb11a77c7a)
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/947f1af2-5d07-4977-a512-8d4a2e51b657)
+
+Ahora el paquete vuelve al patch panel B
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/d1e6d561-03f2-4681-8c70-2bb780731fc1)
+
+Y de ahí vuelve a pasar por el patch panel de interconexiones
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/e12097bf-84f9-41d5-9ce0-52e80bb1094f)
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/bc55ee92-35b3-45da-9f8b-076dc711d924)
+
+Despues de eso, el paquete pasa por el SW4
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/88a83bc4-00d6-4697-a273-f1df1d681336)
+
+Vuelve a pasar por el Patch panel B
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/5d136ad1-b7c9-4f8b-99af-66f185290ed9)
+
+Y listo, tenemos conexión entre la pc2 y la pc11
+
 ## Conclusiones
 Concluyendo el proyecto con exito. Se puede concluir que los conceptos del curso fueron reforzados y practicados existosamente. Se logro la obtención de la habilidad de la creación de diferentes tipos de redes segun sean las necesidades(LAN y/o WAN). Y la manipulación de estas por medio de los conocimientos de los distintos dispositvos, intermediarios, terminales y demas junto con sus respectivas configuraciones. Sin dejar de lado la mencion del conocimientos de los distintos protocolos y lineamientos existentes. Finalmente la practica nos permitio visualizar lo que puede ser un acercamiento a lo que podría una situación en la vida real de nosotros como Ingenierios Informaticos.
 
