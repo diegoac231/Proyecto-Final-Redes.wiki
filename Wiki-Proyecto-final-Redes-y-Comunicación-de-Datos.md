@@ -137,6 +137,71 @@ Desarrollo
 
 Se realizó una reunión remota mediante la plataforma de Microsoft Teams con los tres integrantes del grupo de trabajo. La reunión inició leyendo las indicaciones y la rubrica del proyecto(Word y Excel) para que así cada integrante tuviera una idea de las diferentes tareas que se necesitaban realizar. Ya teniendo esto claro, y tomando en cuenta la habilidades de cada integrante, procedimos con la división de roles, adicionalmente, llegamos al acuerdo de comunicarnos mediante un grupo de chat de la aplicación whatsapp por si cualquier integrante del grupo presentaba alguna dificultad o duda. Por último, fijamos volver a reunirnos por Teams el 17 de mayo de 2023.
 
+## Actas de Reunión 
+### Acta #1
+Acta de reunión de proyecto final
+Mayo 06 de 2023 
+
+Asistentes
+
+Felipe Mendoza, Valentina Rodriguez y Diego Avila.
+
+Orden del día 
+
+Distribución de roles y tareas.
+
+Desarrollo
+
+Se realizó una reunión remota mediante la plataforma de Microsoft Teams con los tres integrantes del grupo de trabajo. La reunión inició leyendo las indicaciones y la rubrica del proyecto(Word y Excel) para que así cada integrante tuviera una idea de las diferentes tareas que se necesitaban realizar. Ya teniendo esto claro, y tomando en cuenta la habilidades de cada integrante, procedimos con la división de roles, adicionalmente, llegamos al acuerdo de comunicarnos mediante un grupo de chat de la aplicación whatsapp por si cualquier integrante del grupo presentaba alguna dificultad o duda. Por último, fijamos volver a reunirnos por Teams el 17 de mayo de 2023.
+
+### Acta 2
+Acta de reunión de proyecto final
+Mayo 10 de 2023 
+
+Asistentes
+
+Felipe Mendoza, Valentina Rodriguez y Diego Avila.
+
+Orden del día 
+
+Verificación y socialización de avances. "Dudas y/o problemas(?)"
+
+Desarrollo
+
+Se realizó una reunión presencial en la Universidad. Con respecto a la reunión anterior, se socializo los primeros avances que habia realizado cada uno. Ya sea del montaje de la topología como investigación y estudio para realización de los multiples elementos solicitados. Se reasignaron los roles por dominio de los temas segun lo estudiado de cada uno. Y se establecio una tercera reunión para el siguiente fin de semana(13 o 14 de mayo).
+
+### Acta 3
+Acta de reunión de proyecto final
+Mayo 14 de 2023 
+
+Asistentes
+
+Felipe Mendoza, Valentina Rodriguez y Diego Avila.
+
+Orden del día 
+
+Verificación de avances, configuración campus y servidores.
+
+Desarrollo
+
+Se realizó una reunión remota mediante la plataforma de Microsoft Teams con los tres integrantes del grupo de trabajo. La reunión consisitio en la verificación en los avances realizados en el apartado del campus. Configuración de switches, vlans, routers y servidores. Y observar posibles errores que  estuvieran presentes. Para posteriormente en la ultima reunión, terminar con el setup de la casa inteligente y el access point.
+
+### Acta 4
+Acta de reunión de proyecto final
+Mayo 17 de 2023 
+
+Asistentes
+
+Felipe Mendoza, Valentina Rodriguez y Diego Avila.
+
+Orden del día 
+
+Verificación de avances, casa inteligente, access point, video y wiki
+
+Desarrollo
+
+Se realizó una reunión remota mediante la plataforma de Microsoft Teams con los tres integrantes del grupo de trabajo. La reunión fue realizada con el fin de verificar los elementos que quedaban restantes a realizar. Como lo eran el setup de la casa inteligente y el AC inalambrico. Con la verificación de que todo funcionaba, se procedio a dialogar lo que debia ir en la wiki y finalizar con la realización del video. Con esta reunión lo ideal era haber terminado el proyecto, sin embargo posteriormente pudieron haber algunos cambios ligeros que serían dialogados por el grupo de WhatsApp.
+
 
 
 ## Comandos adicionales utilizados
