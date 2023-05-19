@@ -404,28 +404,3 @@ if __name__ == "__main__":
 	main()
 
 
-
-
-
-
-
-
-Telnet
-
-
-interface vlan 1
-ip ad 128.14.12.250 255.255.255.0
-no shutdown
-exit
-line vty 0 15
-transport input telnet
-password cisco
-login 
-exit
-exit
-show r
-
-enable secret cisco
-exit
-
-192.168.50.1
