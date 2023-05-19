@@ -118,6 +118,9 @@ Con esto realizado, para finalizar unicamente era necesario entrar en cualquier 
 
 ![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/6d29d3f2-0d28-4679-9ab9-00d1099a6679)
 
+Conexión WEB
+
+
 ## Verificaciones del funcionamiento
 
 ![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/89098363-1d25-45dd-a2e8-5f0fb350c4d6)
@@ -186,6 +189,45 @@ Vuelve a pasar por el Patch panel B
 ![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/5d136ad1-b7c9-4f8b-99af-66f185290ed9)
 
 Y listo, tenemos conexión entre la pc2 y la pc11
+
+
+Conexión WEB
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/dc6a8410-7f89-4eb3-86a4-77026ce863e4)
+
+Primero, en el PC se llama a la página que queremos acceder.
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/54870360-1718-4dcb-b6b0-5f6a5678407b)
+
+Este envía el paquete hasta su switch más cercano
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/6880fdca-a90f-49ed-a4d0-cfacd905ba8f)
+
+El switch se lo envía a los switches conectados a él para que el que tiene la conexión con el router se lo envié, como se ve en la siguiente foto
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/9eec125f-0bcb-44c0-b35b-9490c78b68e9)
+
+Este router a través del RIP versión dos, le envía el paquete a el router ISP porque este ya sabe que tiene la red que estamos buscando y enviando
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/469b3079-6b34-443a-817f-a295048cdd8d)
+
+El ISP envía el mensaje al switch de la red para que este se la pase a el servidor DNS
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/5b585c1a-a1ba-4a7d-a4ad-e13418a18116)
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/eaa1d84f-d4d1-4d20-b405-3b04f41633a3)
+
+En el servidor DNS devuelve el paquete al pc para decirle que ip pertenece a la pagina que esta buscando, este paquete se devuelve por la misma ruta hasta llegar al pc como se ve en la figura siguiente.
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/2aac54b6-413c-4636-a5ef-4b03148ded1e)
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/2bac287e-cad2-4cd4-bd36-656822163021)
+
+Aquí se crea el otro paquete (Verde) para ya conectarse al servidor web y tener conectividad, este paquete vuelve al servidor por la misma ruta mostrada para el paquete marron.
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/29a3e964-5406-4008-84c6-43d26aaf73e2)
+
+El paquete llega al servidor y vuelve por el mismo camino dándole conexión al PC y de esta forma se logró la conectividad 
 
 ## Conclusiones
 Concluyendo el proyecto con exito. Se puede concluir que los conceptos del curso fueron reforzados y practicados existosamente. Se logro la obtención de la habilidad de la creación de diferentes tipos de redes segun sean las necesidades(LAN y/o WAN). Y la manipulación de estas por medio de los conocimientos de los distintos dispositvos, intermediarios, terminales y demas junto con sus respectivas configuraciones. Sin dejar de lado la mencion del conocimientos de los distintos protocolos y lineamientos existentes. Finalmente la practica nos permitio visualizar lo que puede ser un acercamiento a lo que podría una situación en la vida real de nosotros como Ingenierios Informaticos.
