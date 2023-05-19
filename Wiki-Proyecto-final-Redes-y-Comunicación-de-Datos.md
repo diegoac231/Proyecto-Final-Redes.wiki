@@ -119,6 +119,24 @@ Con esto realizado, para finalizar unicamente era necesario entrar en cualquier 
 ## Conclusiones
 Concluyendo el proyecto con exito. Se puede concluir que los conceptos del curso fueron reforzados y practicados existosamente. Se logro la obtención de la habilidad de la creación de diferentes tipos de redes segun sean las necesidades(LAN y/o WAN). Y la manipulación de estas por medio de los conocimientos de los distintos dispositvos, intermediarios, terminales y demas junto con sus respectivas configuraciones. Sin dejar de lado la mencion del conocimientos de los distintos protocolos y lineamientos existentes. Finalmente la practica nos permitio visualizar lo que puede ser un acercamiento a lo que podría una situación en la vida real de nosotros como Ingenierios Informaticos.
 
+## Acta de Reunión
+Acta de reunión de proyecto final
+Mayo 06 de 2023 
+
+Asistentes
+
+Felipe Mendoza, Valentina Rodriguez y Diego Avila.
+
+Orden del día 
+
+Distribución de roles y tareas.
+
+Desarrollo
+
+Se realizó una reunión remota mediante la plataforma de Microsoft Teams con los tres integrantes del grupo de trabajo. La reunión inició leyendo las indicaciones y la rubrica del proyecto(Word y Excel) para que así cada integrante tuviera una idea de las diferentes tareas que se necesitaban realizar. Ya teniendo esto claro, y tomando en cuenta la habilidades de cada integrante, procedimos con la división de roles, adicionalmente, llegamos al acuerdo de comunicarnos mediante un grupo de chat de la aplicación whatsapp por si cualquier integrante del grupo presentaba alguna dificultad o duda. Por último, fijamos volver a reunirnos por Teams el 17 de mayo de 2023.
+
+
+
 ## Comandos adicionales utilizados
 
 cisco
