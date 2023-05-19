@@ -22,22 +22,39 @@ Tomando esto en cuenta, se realizaron las siguientes conexiones:
 ![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/f8e236f4-c5b3-47d1-b710-882f12249bb7)
 
 Se realizó la configuración básica del switch, y a continuación configuramos cada VLAN con el siguiente proceso:
+
 Switch(config)# vlan (numero de la VLAN)
+
 Switch(config-vlan)#exit
+
 Switch(config)# interface range fastEthernet 0/(rango de los puertos)
+
 Switch(config-if-range)#switchport mode access
+
 Switch(config-if-range)#switchport access vlan (numero de la VLAN que coresponda al rango de puertos asignados)
+
 Switch(config-if-range)#exit
+
 Switch(config)# interface gigabitEthernet 0/1 (este es el puerto en el cual esta conetctado el router1 campus al SW3)
+
 Switch(config-if)# switchport mode trunk
+
 Y para guardar todo esto se utilizó el comando copy running-config startup-config
+
 Ya con esto configurado, proseguimos a la configuración del router, en un principio se realizaron las configuraciones básicas, y después realizamos la siguiente configuración: 
+
 Router(config)# interface gigabitEthernet 0/1
+
 Router(config-if)# no shutdown
+
 Router(config-if)# ip address 128.14.0.1 255.255.255.0
+
 Router(config-if)# exit
+
 Router(config-)# interface gigabitEthernet 0/1.(numero de VLAN)
+
 Router(config-subif)# encapsulation dot1Q (numero VLAN)
+
 Router(config-subif)# ip address (colocacmos la respective direccion ip que corresponda con el numero de VLAN junto a su respectiva mascara de subred como se ve en la tabla naranja)
 (aun no usamos el comando exit)
 Después de esto, le asignamos una dirección IP, una mascara de subred y un Default Gateway a nuestro servidor 
@@ -51,9 +68,13 @@ Ya con esto listo, nos fuimos a la pestaña de Services, seleccionamos la opció
 ![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/2c7d42a9-3835-4f03-ae6e-c8cd544e8ea0)
 
 Y después de esto volvemos a la configuración del router en donde la habíamos dejado y hacemos lo siguiente:
+
 Router(config-subif)# ip helper-address 128.14.12.254 (la direccion IP de nuestro servidor DHCP)
+
 Router(config-subif)# exit
+
 Router(config)#
+
 (ya despues de esto hacemos el mismo proceso del router y del servidor para todas las VLANs)
 
 Gracias a esto, no va a ser necesario asignarle una dirección ip manualmente a cada PC, sino que este se le asignará automáticamente dependiendo del puerto en el que este conectado,
