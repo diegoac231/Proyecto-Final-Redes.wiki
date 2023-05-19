@@ -80,3 +80,18 @@ Y para conectar las tablets y/0 smartphones tenemos que conectarnos de una maner
 Ahora para conectar tanto nuestros de la red Campus como a los usuarios de Mi casa inteligente, tenemos que conectar nuestro router Campus a nuestro router ISP mediante un cable serial DCP. Para lograr esto tuvimos que colocar el modulo WIC-1T en ambos routers.
 
 ![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/e720e6e4-f825-4022-842b-91373e6381be)
+
+Para la configuración y construcción de la casa inteligente. Se realizo la topología solicitada. 
+Se hicieron las respectivas conexiones, incluyendo la conexión manuel inalambrica que se tenía que realizar en el caso del smartphone y la laptop.
+Esta se realizo manuealmente por medio del aparta wireless en el cual se registraba en el ssid la red que en nuestra caso era HomeGateway para conectar.
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/f61375e8-1c6d-4b9a-8fc2-83c64bb55717)
+
+Se procedio con la configuración de los dispositivos Iot. Para poder ser controlados desde cualquier otro dispositivo, era necesario cambiar la configuración de server de estos a HomeGateway. La cual era la que habilitaba a todos los dispositivos que estuvieran en la red la capacidad de detectar y controlar este tipo de dispositivos.
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/f2f441a7-ac39-4a5f-87fd-5ad7c074a8df)
+
+Con esto realizado, para finalizar unicamente era necesario entrar en cualquier dispositivo. Ingresar al desktop y seleccionar la opcion de IoT Monitor. Donde se mostraba una pagina en la cual de manera predeterminada te direccionaba y te permitia el acceso con un usuario y contraseñas de igual forma predeterminadas. Para terminar con el acceso a todos los dispositivos IoT.
+
+![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/6d29d3f2-0d28-4679-9ab9-00d1099a6679)
+
