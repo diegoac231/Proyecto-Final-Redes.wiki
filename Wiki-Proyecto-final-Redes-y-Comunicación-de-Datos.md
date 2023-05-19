@@ -117,6 +117,7 @@ Con esto realizado, para finalizar unicamente era necesario entrar en cualquier 
 ![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/6d29d3f2-0d28-4679-9ab9-00d1099a6679)
 
 ## Conclusiones
+Concluyendo el proyecto con exito. Se puede concluir que los conceptos del curso fueron reforzados y practicados existosamente. Se logro la obtención de la habilidad de la creación de diferentes tipos de redes segun sean las necesidades(LAN y/o WAN). Y la manipulación de estas por medio de los conocimientos de los distintos dispositvos, intermediarios, terminales y demas junto con sus respectivas configuraciones. Sin dejar de lado la mencion del conocimientos de los distintos protocolos y lineamientos existentes. Finalmente la practica nos permitio visualizar lo que puede ser un acercamiento a lo que podría una situación en la vida real de nosotros como Ingenierios Informaticos.
 
 ## Comandos adicionales utilizados
 
