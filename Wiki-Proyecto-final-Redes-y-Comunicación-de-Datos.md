@@ -95,3 +95,295 @@ Con esto realizado, para finalizar unicamente era necesario entrar en cualquier 
 
 ![image](https://github.com/diegoac231/Proyecto-Final-Redes/assets/125577841/6d29d3f2-0d28-4679-9ab9-00d1099a6679)
 
+## Conclusiones
+
+## Comandos adicionales utilizados
+
+cisco
+
+
+vlan 35
+name vlan35
+exit
+vlan 20
+name vlan20
+exit
+vlan 40
+name vlan40
+exit
+vlan 55
+name vlan55
+exit
+
+
+vlan 99
+name vlan99
+exit
+interface range fa0/2-6
+switchport mode trunk
+switchport access vlan 99
+exit
+
+
+interface range fa0/7-10
+switchport mode access
+switchport access vlan 35
+exit
+
+interface range fa0/11-15
+switchport mode access
+switchport access vlan 20
+exit
+
+interface range fa0/16-20
+switchport mode access
+switchport access vlan 40
+exit
+
+interface range fa0/21-24
+switchport mode access
+switchport access vlan 55
+exit
+
+
+interface range fa0/2-6
+switchport mode trunk
+exit
+
+
+do show vlan
+
+spanning-tree mode rapid-pvst
+
+
+hostname SW1
+enable secret cisco123
+line console 0
+password cisco123
+exit
+line vty 0 4
+password cisco123
+login
+exit
+banner motd #SOLO ADMIN#
+
+
+
+
+Router
+
+interface fa0/1.20
+encapsulation dot1q 20
+ip ad 128.14.0.1 255.255.252.0
+no shutdown
+exit
+
+interface fa0/1.35
+encapsulation dot1q 35
+ip ad 128.14.4.1 255.255.252.0
+no shutdown
+exit
+
+interface fa0/1.40
+encapsulation dot1q 40
+ip ad 128.14.8.1 255.255.252.0
+no shutdown
+exit
+
+interface fa0/1.55
+encapsulation dot1q 55
+ip ad 128.14.12.1 255.255.255.0
+no shutdown
+exit
+
+interface fa0/1
+no shutdown
+
+
+interface fa0/1.99
+encapsulation dot1q 99
+ip ad 128.14.13.1 255.255.255.0
+ip helper-address 128.14.12.254
+no shutdown
+exit
+
+
+
+
+interface fa0/1.20
+ip helper-address 128.14.12.254
+exit
+interface fa0/1.35
+ip helper-address 128.14.12.254
+exit
+interface fa0/1.40
+ip helper-address 128.14.12.254
+exit
+interface fa0/1.55
+ip helper-address 128.14.12.254
+exit
+
+
+
+
+Router serial campus
+
+interface serial 0/2/0
+ip address 11.130.6.1 255.255.255.0
+no shutdown
+
+router rip
+version2
+(Las redes que conoce)
+network 11.130.6.0
+network 128.14.0.0
+network 128.14.4.0
+network 128.14.8.0
+network 128.14.12.0
+
+hostname R1
+enable secret cisco123
+line console 0
+password cisco123
+exit
+line vty 0 4
+password cisco123
+login
+exit
+banner motd #SOLO ADMIN#
+
+
+
+
+
+
+
+Router serial ISP
+
+interface serial 0/2/0
+ip address 11.130.6.2 255.255.255.0
+no shutdown
+
+interface fastEthernet 0/0
+ip address 209.175.54.1 255.255.255.224
+no shutdown
+
+router rip
+version2
+(Las redes que conoce)
+network 11.130.6.0
+network 209.175.54.0
+
+hostname ISP
+enable secret cisco123
+line console 0
+password cisco123
+exit
+line vty 0 4
+password cisco123
+login
+exit
+banner motd #SOLO ADMIN#
+
+
+servidores 209.175.54.0/24
+
+
+Socket servidor
+
+from tcp import *
+from time import *
+
+port = 1234
+server = TCPServer()
+
+def onTCPNewClient(client):
+	def onTCPConnectionChange(type):
+		print("connection to " + client.remoteIP() + " changed to state " + str(type))
+		
+	def onTCPReceive(data):
+		print("received from " + client.remoteIP() + " with data: " + data)
+		x = int(data)%2
+		if x == 0:
+			client.send("Hola")
+		else:
+			client.send("Adios")
+		# send back same data
+		client.send(data)
+
+	client.onConnectionChange(onTCPConnectionChange)
+	client.onReceive(onTCPReceive)
+
+def main():
+	server.onNewClient(onTCPNewClient)
+	print(server.listen(port))
+	
+	# don't let it finish
+	while True:
+		sleep(3600)
+
+if __name__ == "__main__":
+	main()
+
+
+
+socket cliente
+
+
+from tcp import *
+from time import *
+
+serverIP = "10.0.0.3"
+serverPort = 1234
+
+client = TCPClient()
+
+def onTCPConnectionChange(type):
+	print("connection to " + client.remoteIP() + " changed to state " + str(type))
+
+def onTCPReceive(data):
+	print("received from " + client.remoteIP() + " with data: " + data)
+
+def main():
+	client.onConnectionChange(onTCPConnectionChange)
+	client.onReceive(onTCPReceive)
+
+	print(client.connect(serverIP, serverPort))
+
+	count = 0
+	while True:
+		count += 1
+		data = count
+		client.send(data)
+
+		sleep(5)
+
+if __name__ == "__main__":
+	main()
+
+
+
+
+
+
+
+
+Telnet
+
+
+interface vlan 1
+ip ad 128.14.12.250 255.255.255.0
+no shutdown
+exit
+line vty 0 15
+transport input telnet
+password cisco
+login 
+exit
+exit
+show r
+
+enable secret cisco
+exit
+
+192.168.50.1
